@@ -1,0 +1,27 @@
+/* Colores corporativos SENA */
+:root {
+    --sena-verde: #rojo;
+    --sena-azul: #dorado;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.btn-success {
+    background-color: var(--sena-verde) !important;
+    border-color: var(--sena-verde) !important;
+}
+
+.text-success {
+    color: var(--sena-verde) !important;
+}
+
+.table-success {
+    background-color: var(--sena-verde) !important;
+    color: white;
+}
+
+.card-header.bg-success {
+    background-color: var(--sena-verde) !important;
+}
